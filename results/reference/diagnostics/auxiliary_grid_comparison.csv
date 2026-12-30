@@ -1,0 +1,5 @@
+grid,method,c_eval,inside_points,margin_violations,strict_margin_violations,invariance_violations,max_margin
+previous_uniform,quadratic,399.26336380016437,141120,0,0,0,-0.057682802531645455
+previous_uniform,neural,746.6739636964312,199589,0,0,0,-0.0559568061840488
+intended_near_origin,quadratic,399.26336380016437,316800,0,6218,0,2.2641340948290152e-14
+intended_near_origin,neural,746.6739636964312,316800,0,6218,0,2.264134088485574e-14

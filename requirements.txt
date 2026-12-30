@@ -1,0 +1,10 @@
+# Original experiment used Python 3.9.10 and a CPU PyTorch 2.6.0 build.
+# Prefer the existing verified environment rather than creating a new one.
+numpy==1.21.5
+scipy==1.7.1
+torch==2.6.0
+stable-baselines3==2.7.1
+gymnasium==1.1.1
+cloudpickle==2.0.0
+# Matplotlib version of the original environment was not recorded.
+matplotlib>=3.5,<4
